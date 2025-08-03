@@ -1,0 +1,85 @@
+/* [project]/styles/upload.module.css [app-client] (css) */
+.upload-module__DzfUeq__container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.upload-module__DzfUeq__heading {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.upload-module__DzfUeq__form {
+  background: #f8fafc;
+  border-radius: 1rem;
+  flex-direction: column;
+  gap: 1.2rem;
+  padding: 2rem;
+  display: flex;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, .05);
+}
+
+.upload-module__DzfUeq__input, .upload-module__DzfUeq__fileInput {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: .9rem;
+  font-size: 1rem;
+}
+
+.upload-module__DzfUeq__button {
+  color: #fff;
+  cursor: pointer;
+  background: linear-gradient(to right, #4f46e5, #3b82f6);
+  border: none;
+  border-radius: 8px;
+  padding: .9rem;
+  font-weight: bold;
+  transition: all .3s;
+}
+
+.upload-module__DzfUeq__button:hover {
+  background: linear-gradient(to right, #4338ca, #2563eb);
+}
+
+.upload-module__DzfUeq__notesSection {
+  margin-top: 3rem;
+}
+
+.upload-module__DzfUeq__grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  display: grid;
+}
+
+.upload-module__DzfUeq__card {
+  text-align: left;
+  background: #fff;
+  border-radius: 1rem;
+  padding: 1rem;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, .06);
+}
+
+.upload-module__DzfUeq__card h4 {
+  margin: .5rem 0;
+  font-weight: 600;
+}
+
+.upload-module__DzfUeq__card p {
+  color: #4b5563;
+  margin-bottom: .8rem;
+  font-size: .9rem;
+}
+
+.upload-module__DzfUeq__downloadLink {
+  color: #2563eb;
+  margin-top: .5rem;
+  font-weight: 500;
+  text-decoration: underline;
+  display: inline-block;
+}
+
+/*# sourceMappingURL=styles_upload_module_0897203b.css.map*/
